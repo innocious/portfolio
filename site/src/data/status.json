@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:26:29.469Z",
+  "generatedAt": "2026-12-06T01:05:32.218Z",
   "backend": {
     "state": "offline",
     "activeHost": "arm",
@@ -9,7 +9,7 @@
     {
       "name": "Portfolio (GitHub Pages)",
       "state": "online",
-      "latencyMs": 134
+      "latencyMs": 204
     },
     {
       "name": "Demo API",
